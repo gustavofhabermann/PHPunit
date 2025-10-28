@@ -1,0 +1,1 @@
+{"version":2,"defects":[],"times":{"EmailTest::testValidarTipoDaInstancia":0.004,"EmailTest::testTestarRetornoDaInstancia":0.001,"EmailTest::testRetornaExcecaoSeEmailForInvalido":0.001,"UsuarioTest::testGetEmailComMock":0.008}}
